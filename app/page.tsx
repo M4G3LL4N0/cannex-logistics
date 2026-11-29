@@ -65,7 +65,7 @@ export default function Home() {
           Cannex
         </Link>
         <nav className="flex items-center gap-4 text-sm text-white/70">
-          <Link href="/how-it-works" className="hover:text-white">
+          <Link href="#transfer-flow" className="hover:text-white">
             How it works
           </Link>
           <a
@@ -167,7 +167,7 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="mx-auto max-w-6xl px-4 py-16 sm:px-6">
+        <section id="transfer-flow" className="mx-auto max-w-6xl px-4 py-16 sm:px-6">
           <h2 className="text-2xl font-semibold sm:text-3xl">How a transfer moves</h2>
           <ol className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
             {steps.map((step, i) => (
